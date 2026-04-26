@@ -1,10 +1,10 @@
 {
   "development": {
     "username": "root",
-    "password": "1234",
+    "password": "Galindo_333",
     "database": "db_tiendavirtual",
     "host": "localhost",
-    "port": 3307,
+    "port": 3306,
     "dialect": "mysql"
   },
   "test": {

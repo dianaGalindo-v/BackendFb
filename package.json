@@ -1,14 +1,14 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "Creacion de API-REST para una tienda virtual ",
-  "homepage": "https://github.com/dianaGalindo-v/Backend#readme",
+  "description": "Creacion de API-REST para una tienda virtual de Futbol ",
+  "homepage": "https://github.com/dianaGalindo-v/BackendFb#readme",
   "bugs": {
-    "url": "https://github.com/dianaGalindo-v/Backend/issues"
+    "url": "https://github.com/dianaGalindo-v/BackendFb/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/dianaGalindo-v/Backend.git"
+    "url": "https://github.com/dianaGalindo-v/BackendFb.git"
   },
   "license": "ISC",
   "author": "Diana Galindo Vergara",
